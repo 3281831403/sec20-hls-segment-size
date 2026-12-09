@@ -1,0 +1,8 @@
+[project]
+name = "sec20-hls-segment-size"
+version = "0.1.0"
+description = "HLS segment duration table"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
